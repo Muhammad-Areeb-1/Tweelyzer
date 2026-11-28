@@ -7,3 +7,6 @@ Thumbs.db
 
 # Environment files (each app also ignores its own)
 .env
+
+# brag output
+brag-output/

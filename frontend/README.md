@@ -19,7 +19,7 @@ React web app for Tweelyzer. Paste a Twitter/X post URL and get its sentiment, w
 
 ## Getting started
 
-Requires Node.js 18+ and a running Tweelyzer backend (see the `backend` branch; default `http://127.0.0.1:8000`).
+Requires Node.js 18+ and a running [Tweelyzer backend](../backend) (default `http://127.0.0.1:8000`).
 
 1. Install dependencies:
 

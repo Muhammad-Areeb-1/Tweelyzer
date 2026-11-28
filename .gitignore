@@ -1,6 +1,5 @@
 .env
 venv/
+.venv/
 __pycache__/
 *.pyc
-conf.py
-analyzers/IDK.txt

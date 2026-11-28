@@ -6,16 +6,10 @@ AI-powered analysis for Twitter/X posts. Paste a tweet URL and Tweelyzer will:
 - **Detect claims**: decide whether the tweet makes a check-worthy factual claim
 - **Fact-check**: search the web for evidence, compare each piece against the claim with a natural language inference (NLI) model, and return a verdict (`Likely True`, `Possibly True`, `Possibly False`, `Likely False` or `Unclear`) with the evidence behind it
 
-## Demo
+> [!NOTE]
+> Tweelyzer is a prototype. Its verdicts come from compact, off-the-shelf models and a small sample of web results, so they can be wrong or miss context. Treat them as a starting point for your own checking, not as a final ruling.
 
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/7ab2ef52-3074-42ff-b6e5-c0adae3f1ec4">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/media/demo-dark.jpg">
-      <img alt="Tweelyzer demo: a viral tweet is analyzed, fact-checked as Likely False with 91% confidence, and exported as a report" src="docs/media/demo-light.jpg" width="800">
-    </picture>
-  </a>
-</p>
+## Demo
 
 https://github.com/user-attachments/assets/7ab2ef52-3074-42ff-b6e5-c0adae3f1ec4
 

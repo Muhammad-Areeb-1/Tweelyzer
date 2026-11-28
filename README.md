@@ -1,40 +1,62 @@
 # Tweelyzer Frontend
 
-A Twitter analytics web application built with React and TypeScript.
+React web app for Tweelyzer. Paste a Twitter/X post URL and get its sentiment, whether it makes a factual claim, and an evidence-backed fact-check verdict.
 
-## What is this?
+## Features
 
-This is the frontend for Tweelyzer - a project for analyzing Twitter data.
+- Tweet preview with author and engagement metrics
+- Sentiment breakdown (positive / neutral / negative)
+- Claim detection and fact-check verdict with supporting and refuting evidence from the web
+- Downloadable text report of the full analysis
+- Light and dark themes
 
-## Tech Stack
+## Tech stack
 
-- **React** with TypeScript
-- **Vite** for build tooling
-- **Tailwind CSS** for styling
-- **shadcn-ui** for UI components
+- React + TypeScript
+- Vite
+- Tailwind CSS + shadcn/ui
+- React Router
 
-## Getting Started
+## Getting started
+
+Requires Node.js 18+ and a running Tweelyzer backend (see the `backend` branch; default `http://127.0.0.1:8000`).
 
 1. Install dependencies:
 
-```bash
-npm install --legacy-peer-deps
-```
+   ```bash
+   npm install --legacy-peer-deps
+   ```
 
-2. Run the development server:
+2. (Optional) Point the app at a different backend by copying `.env.example` to `.env` and editing it:
 
-```bash
-npm run dev
-```
+   ```bash
+   VITE_API_BASE_URL=http://127.0.0.1:8000
+   ```
 
-3. Open [http://localhost:5173](http://localhost:5173) in your browser
+3. Start the dev server:
 
-## Development
+   ```bash
+   npm run dev
+   ```
 
-- **Edit locally**: Clone this repo and use your preferred IDE
+4. Open [http://localhost:8080](http://localhost:8080).
 
 ## Scripts
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production into `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## Project structure
+
+```
+src/
+├── pages/        Home, Analyze, NotFound
+├── components/   tweet card, sentiment and fact-check panels, export, theme
+│   └── ui/       shadcn/ui primitives
+├── lib/          API client (api.ts), report export, utilities
+└── types/        API request/response types
+```

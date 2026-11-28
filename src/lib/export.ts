@@ -101,14 +101,6 @@ export function downloadTxtFile(content: string, filename: string): void {
       return;
     }
     
-    // Modern browsers
-    if (window.navigator && (window.navigator as any).msSaveBlob) {
-      // Internet Explorer
-      (window.navigator as any).msSaveBlob(blob, `${filename}.txt`);
-      console.log(`IE download initiated for: ${filename}.txt`);
-      return;
-    }
-    
     // Standard approach for modern browsers
     if (window.URL && window.URL.createObjectURL) {
       const url = URL.createObjectURL(blob);
